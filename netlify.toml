@@ -1,0 +1,23 @@
+# Netlify configuration for a no-build static site.
+# index.html lives at the repository root, so the publish directory is ".".
+
+[build]
+  publish = "."
+  # No build step — this is plain HTML/CSS/JS served as-is.
+  command = ""
+
+# Sensible security headers for all routes.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+    X-XSS-Protection = "1; mode=block"
+
+# Long cache policy for static image assets (content-addressed by filename).
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
