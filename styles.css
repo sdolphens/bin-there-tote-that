@@ -414,8 +414,9 @@ p {
 }
 
 .hero-stats {
-  display: flex;
-  gap: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 40px;
 }
 
 .hero-stat {
@@ -1573,7 +1574,7 @@ p {
   .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
   
   .form-row { grid-template-columns: 1fr; }
-  .hero-stats { flex-direction: column; gap: 16px; align-items: center; }
+  .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; }
   .trust-inner { gap: 24px; }
   .savings-box { flex-direction: column; text-align: center; }
 }
@@ -1585,6 +1586,7 @@ p {
   .contact-info, .contact-form { padding: 32px 24px; }
   .hero-buttons { flex-direction: column; align-items: center; }
   .btn-lg { width: 100%; justify-content: center; }
+  .hero-stats { grid-template-columns: 1fr; gap: 18px; }
 }
 /* ═══════════════════════════════════════════════════════ */
 /* HERO PLACEHOLDER IMAGE                                  */
