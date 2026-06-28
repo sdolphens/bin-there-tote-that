@@ -897,16 +897,15 @@ p {
 }
 
 .use-case-card {
-  background: rgba(255,255,255,0.07);
-  border: 1px solid rgba(255,255,255,0.1);
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+  border: 1px solid var(--accent-light);
   border-radius: var(--radius-lg);
   padding: 32px;
   transition: var(--transition);
-  backdrop-filter: blur(10px);
 }
 
 .use-case-card:hover {
-  background: rgba(255,255,255,0.12);
+  background: linear-gradient(135deg, var(--accent-light) 0%, var(--accent) 100%);
   transform: translateY(-4px);
 }
 
@@ -916,13 +915,13 @@ p {
 }
 
 .use-case-card h4 {
-  color: white;
+  color: var(--primary-dark);
   margin-bottom: 10px;
   font-size: 1.15rem;
 }
 
 .use-case-card p {
-  color: rgba(255,255,255,0.7);
+  color: rgba(10,10,10,0.8);
   font-size: 0.9rem;
   line-height: 1.7;
   margin: 0;
